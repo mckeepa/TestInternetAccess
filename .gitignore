@@ -1,0 +1,36 @@
+# Node.js
+node_modules/
+.env
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+dist/
+build/
+coverage/
+.DS_Store
+*.log
+*.tsbuildinfo
+
+# Optional: OS-specific
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Optional: test output
+/test/
+
+# Optional: local config
+*.local
+
+# Optional: lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Optional: ignore generated files
+*.out
+*.pid
+
+# Optional: ignore by convention
+logs/
